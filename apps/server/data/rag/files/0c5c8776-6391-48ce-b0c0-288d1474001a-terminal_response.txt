@@ -1,0 +1,61 @@
+
+C:\Users\Abdul Moiz\Desktop\New folder\argon-v2 rw>python run_argon.py
+[INFO] Argon runner (unpinned)
+
+[RUN] C:\Program Files\nodejs\node.EXE -v (cwd=C:\Users\Abdul Moiz\Desktop\New folder\argon-v2 rw)
+v22.18.0
+
+[RUN] C:\Program Files\nodejs\npm.cmd -v (cwd=C:\Users\Abdul Moiz\Desktop\New folder\argon-v2 rw)
+10.9.3
+
+[STEP] Installing Node deps (no lockfiles)…
+
+[RUN] C:\Program Files\nodejs\npm.cmd install --no-package-lock (cwd=C:\Users\Abdul Moiz\Desktop\New folder\argon-v2 rw\apps\server)
+npm warn workspaces @argon/server in filter set, but no workspace folder present
+
+up to date, audited 394 packages in 23s
+
+109 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+[RUN] C:\Program Files\nodejs\npm.cmd install --no-package-lock (cwd=C:\Users\Abdul Moiz\Desktop\New folder\argon-v2 rw\apps\web)
+npm warn workspaces @argon/web in filter set, but no workspace folder present
+
+up to date, audited 394 packages in 4s
+
+109 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+[STEP] Building…
+
+[RUN] C:\Program Files\nodejs\npm.cmd run build (cwd=C:\Users\Abdul Moiz\Desktop\New folder\argon-v2 rw\apps\server)
+
+> @argon/server@0.1.0 build
+> tsc -p tsconfig.json
+
+src/index.ts:87:27 - error TS1308: 'await' expressions are only allowed within async functions and at the top levels of modules.
+
+87     const { spawnSync } = await import("node:child_process");
+                             ~~~~~
+
+  src/index.ts:78:10
+    78 function resolveFfmpeg(): string | null {
+                ~~~~~~~~~~~~~
+    Did you mean to mark this function as 'async'?
+
+
+Found 1 error in src/index.ts:87
+
+npm error Lifecycle script `build` failed with error:
+npm error code 2
+npm error path C:\Users\Abdul Moiz\Desktop\New folder\argon-v2 rw\apps\server
+npm error workspace @argon/server@0.1.0
+npm error location C:\Users\Abdul Moiz\Desktop\New folder\argon-v2 rw\apps\server
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c tsc -p tsconfig.json
+
+C:\Users\Abdul Moiz\Desktop\New folder\argon-v2 rw>^X
